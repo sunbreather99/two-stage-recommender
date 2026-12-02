@@ -1,0 +1,87 @@
+{
+  "dataset": {
+    "dataset_name": "Amazon Reviews 2023 (5-core Baby Products)",
+    "source_url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023",
+    "license": "MIT / Academic Research (McAuley Lab, UCSD)",
+    "seed": 42,
+    "split_strategy": "temporal_leave_last_out",
+    "num_users": 8703,
+    "num_items": 9857,
+    "train_interactions": 46483,
+    "val_interactions": 8703,
+    "test_interactions": 8703
+  },
+  "training_time_seconds": {
+    "bpr_mf": 76.75,
+    "stage2_ranker": 6.04
+  },
+  "models": {
+    "global_popularity": {
+      "recall@10": 0.02091,
+      "ndcg@10": 0.00897,
+      "map@10": 0.00544,
+      "coverage@10": 0.00142,
+      "mean_rec_popularity@10": 123.36,
+      "recall@20": 0.03344,
+      "ndcg@20": 0.01211,
+      "map@20": 0.00628,
+      "coverage@20": 0.00264,
+      "mean_rec_popularity@20": 103.03
+    },
+    "item_cooccurrence": {
+      "recall@10": 0.00184,
+      "ndcg@10": 0.00114,
+      "map@10": 0.00092,
+      "coverage@10": 0.94775,
+      "mean_rec_popularity@10": 2.5,
+      "recall@20": 0.00414,
+      "ndcg@20": 0.0017,
+      "map@20": 0.00107,
+      "coverage@20": 0.99513,
+      "mean_rec_popularity@20": 3.2
+    },
+    "stage1_bpr_mf": {
+      "recall@10": 0.00942,
+      "ndcg@10": 0.00435,
+      "map@10": 0.00283,
+      "coverage@10": 0.19174,
+      "mean_rec_popularity@10": 45.08,
+      "recall@20": 0.01563,
+      "ndcg@20": 0.00591,
+      "map@20": 0.00326,
+      "coverage@20": 0.27077,
+      "mean_rec_popularity@20": 39.7,
+      "recall@100": 0.05079
+    },
+    "two_stage_bpr_gbdt": {
+      "recall@10": 0.01436,
+      "ndcg@10": 0.00684,
+      "map@10": 0.00459,
+      "coverage@10": 0.224,
+      "mean_rec_popularity@10": 64.26,
+      "recall@20": 0.02218,
+      "ndcg@20": 0.00879,
+      "map@20": 0.00512,
+      "coverage@20": 0.31886,
+      "mean_rec_popularity@20": 54.91
+    }
+  },
+  "cold_start_slice": {
+    "low_activity_users_count": 5235,
+    "high_activity_users_count": 1495,
+    "two_stage_low_activity": {
+      "recall@10": 0.01528,
+      "ndcg@10": 0.00769,
+      "map@10": 0.00541,
+      "coverage@10": 0.18768,
+      "mean_rec_popularity@10": 64.21
+    },
+    "two_stage_high_activity": {
+      "recall@10": 0.0107,
+      "ndcg@10": 0.00463,
+      "map@10": 0.00289,
+      "coverage@10": 0.11231,
+      "mean_rec_popularity@10": 63.94
+    }
+  }
+}
