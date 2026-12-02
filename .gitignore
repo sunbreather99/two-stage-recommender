@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+/data/
+/models/
+*.parquet
+*.csv.gz
+*.jsonl.gz
+*.pt
+*.joblib
+.venv/
+.pytest_cache/
+.DS_Store
